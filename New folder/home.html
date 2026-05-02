@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tanay Lakbay</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+<!-- VIDEO BACKGROUND -->
+<video autoplay muted loop playsinline class="bg-video" preload="none">
+    <source src="videos/bg.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">TANAY LAKBAY</div>
+
+    <nav>
+        <a href="home.html" class="nav-link">HOME</a>
+        <a href="explore.html" class="nav-link">PLACES</a>
+        <a href="food.html" class="nav-link">FOOD</a>
+        <a href="culture.html" class="nav-link">CULTURE</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+    </nav>
+</header>
+<!-- HERO -->
+<section class="hero">
+    <h1>DISCOVER THE BEAUTIFUL TANAY</h1>
+  <br>      
+    <button class="explore-btn" onclick="goToPage()">EXPLORE →</button>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="features reveal">
+    <div>
+        <h3>PLACES</h3>
+        <p>Mountains, waterfalls, churches, and scenic views to explore.</p>
+    </div>
+    <div>
+        <h3>FOOD</h3>
+        <p>Delicious Filipino dishes made with fresh local ingredients.</p>
+    </div>
+    <div>
+        <h3>CULTURE</h3>
+        <p>Rich traditions, festivals, and strong community connection.</p>
+    </div>
+</section>
+
+<!-- WHY -->
+<section class="why reveal">
+   <br> <h2>WHY YOU NEED TO VISIT TANAY?</h2> <br/>
+  <br>      
+    <div class="cards">
+        <div class="card">
+            <img src="images/gg.jpg">
+            <h4>BEAUTIFUL FALLS</h4>
+        </div>
+
+        <div class="card">
+            <img src="images/ff.jpg">
+            <h4>DELICIOUS FOOD</h4>
+        </div>
+
+        <div class="card">
+            <img src="images/festival.jpg">
+            <h4>AMAZING CULTURE</h4>
+        </div>
+    </div>
+</section>
+
+<!-- ORIGIN -->
+<section id="origin" class="origin reveal">
+    <div class="text">
+        <h2>ORIGIN OF TANAY</h2>
+        <p>
+            The name of Tanay comes from the word "tanay," meaning ridge or elevated land.
+            It reflects the town’s mountainous and scenic landscape.
+        </p>
+        <p>
+            Historically, Tanay was relocated in 1620 due to flooding, shaping its identity today.
+        </p>
+    </div>
+
+    <div class="slider">
+        <img id="slide" src="images/martessem-resort-in-tanay-rizal.jpg">
+        <p>Explore Tanay Views</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Tanay Lakbay | Explore Nature</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+const links = document.querySelectorAll(".nav-link");
+
+links.forEach(link => {
+    if (link.href === window.location.href) {
+        link.classList.add("active");
+    }
+});
+</script>
+</body>
+</html>
